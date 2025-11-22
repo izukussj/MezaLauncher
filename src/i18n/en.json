@@ -1,0 +1,6 @@
+{
+  "control.startGrid": "Start Grid",
+  "control.startRegion": "Start Region",
+  "control.stopAll": "Stop All",
+  "logs.placeholder": "Waiting for output..."
+}

@@ -1,0 +1,9 @@
+[default]
+description = "Permissions required by the launcher UI"
+permissions = [
+  "core:event:default",
+  "core:event:allow-listen",
+  "allow-start-grid",
+  "allow-start-region",
+  "allow-stop-all",
+]

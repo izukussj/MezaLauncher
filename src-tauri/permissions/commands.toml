@@ -1,0 +1,14 @@
+[[permission]]
+identifier = "allow-start-grid"
+description = "Allow invoking the start_grid command."
+commands.allow = ["start_grid"]
+
+[[permission]]
+identifier = "allow-start-region"
+description = "Allow invoking the start_region command."
+commands.allow = ["start_region"]
+
+[[permission]]
+identifier = "allow-stop-all"
+description = "Allow invoking the stop_all command."
+commands.allow = ["stop_all"]

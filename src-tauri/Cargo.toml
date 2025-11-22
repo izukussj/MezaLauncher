@@ -1,0 +1,17 @@
+[package]
+name = "meza-launcher"
+version = "0.1.0"
+edition = "2021"
+description = "Meza Launcher POC"
+license = "MIT"
+authors = ["Meza Contributors"]
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "2.0.0", features = [ "tray-icon"] }
+tokio = { version = "1.39", features = ["macros", "process", "rt-multi-thread", "sync"] }
+thiserror = "1.0"
+
+[build-dependencies]
+tauri-build = { version = "2.0.0", features = [] }

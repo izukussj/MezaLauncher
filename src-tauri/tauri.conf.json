@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Meza Launcher",
+  "version": "0.1.0",
+  "identifier": "com.meza.launcher",
+  "build": {
+    "beforeBuildCommand": "npm run build",
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Meza Launcher",
+        "width": 1024,
+        "height": 768,
+        "fullscreen": false
+      }
+    ]
+  }
+}

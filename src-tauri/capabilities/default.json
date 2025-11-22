@@ -1,0 +1,13 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "identifier": "default",
+  "description": "Default capability for the launcher desktop UI",
+  "windows": ["main"],
+  "permissions": [
+    "default",
+    "core:event:allow-listen",
+    "allow-start-grid",
+    "allow-start-region",
+    "allow-stop-all"
+  ]
+}

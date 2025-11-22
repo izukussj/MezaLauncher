@@ -1,0 +1,35 @@
+.control-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.control-panel__button {
+  appearance: none;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s ease, opacity 0.1s ease;
+}
+
+.control-panel__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.control-panel__button:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+.control-panel__button--start {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #03241a;
+}
+
+.control-panel__button--stop {
+  background: linear-gradient(135deg, #f97316, #dc2626);
+  color: #2e0707;
+}
